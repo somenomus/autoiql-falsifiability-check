@@ -1,0 +1,24 @@
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.python-version
+.venv/
+venv/
+env/
+
+# Tooling caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local experiment artifacts
+data/
+results/
+logs/
+d3rlpy_logs/
+RWR/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
